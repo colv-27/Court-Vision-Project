@@ -1,0 +1,39 @@
+import { useEffect, useState } from "react";
+import { getRosters, getTrendingAdds, getAllPlayers } from "../service/sleeper-service.js";
+import { findFreeAgents } from "../pickups.js";
+import PlayerCard from "./PlayerCard.jsx";
+
+export default function TopPickups({ league, onBack }) {
+  const [pickups, setPickups] = useState([]);
+  const [players, setPlayers] = useState({});
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    async function load() {
+      const rosters = await getRosters(league.league_id);
+      const trending = await getTrendingAdds();
+      const allPlayers = await getAllPlayers();
+      setPickups(findFreeAgents(trending, rosters));
+      setPlayers(allPlayers);
+      setLoading(false);
+    }
+    load();
+  }, [league]);
+
+  if (loading) return <p>Loading...</p>;
+
+  return (
+    <div>
+      <button onClick={onBack}>Change league</button>
+      <h2>Top 5 pickups for {league.name}</h2>
+      {pickups.map((pickup, i) => (
+        <PlayerCard
+          key={pickup.player_id}
+          rank={i + 1}
+          player={players[pickup.player_id]}
+          adds={pickup.count}
+        />
+      ))}
+    </div>
+  );
+}

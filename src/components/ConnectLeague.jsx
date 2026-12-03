@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { getUser, getLeagues } from "../service/sleeper-service.js";
+import demo from "../data/demo-league.json";
 
 export default function ConnectLeague({ onConnect }) {
   const [username, setUsername] = useState("");
@@ -33,6 +34,11 @@ export default function ConnectLeague({ onConnect }) {
         <button type="submit">Find leagues</button>
       </form>
       {error && <p>{error}</p>}
+
+      <p>
+        No Sleeper league?{" "}
+        <button onClick={() => onConnect(demo.league)}>Try demo league</button>
+      </p>
 
       {leagues.map((league) => (
         <button key={league.league_id} onClick={() => onConnect(league)}>

@@ -1,0 +1,131 @@
+{
+  "league": {
+    "league_id": "demo",
+    "name": "Demo League (made-up data)",
+    "demo": true
+  },
+  "rosters": [
+    {
+      "owner": "Team A",
+      "players": [
+        "2",
+        "9"
+      ]
+    },
+    {
+      "owner": "Team B",
+      "players": [
+        "6",
+        "10"
+      ]
+    }
+  ],
+  "trending": [
+    {
+      "player_id": "1",
+      "count": 412
+    },
+    {
+      "player_id": "2",
+      "count": 380
+    },
+    {
+      "player_id": "3",
+      "count": 355
+    },
+    {
+      "player_id": "4",
+      "count": 301
+    },
+    {
+      "player_id": "5",
+      "count": 288
+    },
+    {
+      "player_id": "6",
+      "count": 260
+    },
+    {
+      "player_id": "7",
+      "count": 231
+    },
+    {
+      "player_id": "8",
+      "count": 204
+    }
+  ],
+  "players": {
+    "1": {
+      "full_name": "Marcus Lane",
+      "position": "PG",
+      "team": "DEN",
+      "news": {
+        "headline": "Lane will start tonight with the regular point guard out",
+        "source": "Team"
+      }
+    },
+    "2": {
+      "full_name": "Theo Okafor",
+      "position": "C",
+      "team": "CHI",
+      "news": {
+        "headline": "Okafor has 3 straight double-doubles off the bench",
+        "source": "ESPN"
+      }
+    },
+    "3": {
+      "full_name": "Jalen Brooks",
+      "position": "SF",
+      "team": "MIA",
+      "news": {
+        "headline": "Brooks could see more minutes after the trade",
+        "source": "ESPN"
+      }
+    },
+    "4": {
+      "full_name": "Andre Vasquez",
+      "position": "SG",
+      "team": "PHX",
+      "news": {
+        "headline": "Coach says Vasquez has earned a bigger role",
+        "source": "NBA"
+      }
+    },
+    "5": {
+      "full_name": "Kofi Mensah",
+      "position": "PF",
+      "team": "TOR",
+      "news": {
+        "headline": "Fans online say Mensah might start next week",
+        "source": "Fan account"
+      }
+    },
+    "6": {
+      "full_name": "Danny Reyes",
+      "position": "PG",
+      "team": "SAC",
+      "news": {
+        "headline": "Reyes is back from his ankle injury",
+        "source": "The Athletic"
+      }
+    },
+    "7": {
+      "full_name": "Luca Bianchi",
+      "position": "SF",
+      "team": "BOS",
+      "news": {
+        "headline": "Bianchi hit 5 threes in his last game",
+        "source": "ESPN"
+      }
+    },
+    "8": {
+      "full_name": "Sam Whitfield",
+      "position": "C",
+      "team": "OKC",
+      "news": {
+        "headline": "Whitfield may get more minutes, according to a podcast",
+        "source": "Podcast"
+      }
+    }
+  }
+}
